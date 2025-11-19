@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helper */
+.input-card {
+  @apply bg-white rounded-xl2 shadow-sm p-6 border border-gray-100;
+}
